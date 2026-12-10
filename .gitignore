@@ -1,0 +1,6 @@
+# รหัสเข้าแอปและแอปฉบับไม่เข้ารหัส ห้ามขึ้น repository
+private/
+build/plain/
+codes*.json
+code.txt
+.DS_Store
